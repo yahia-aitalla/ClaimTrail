@@ -1,0 +1,4868 @@
+{
+  "dataset": "SciFact",
+  "split_method": "StratifiedGroupKFold",
+  "random_state": 42,
+  "n_splits": 8,
+  "grouping_method": "TF-IDF character n-grams",
+  "grouping_threshold": 0.7,
+  "excluded_pairs": [],
+  "validation_fold": 0,
+  "calibration_fold": 1,
+  "final_evaluation": "official_dev",
+  "assignments": [
+    {
+      "claim_id": 0,
+      "group_id": 0,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 2,
+      "group_id": 1,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 4,
+      "group_id": 2,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 6,
+      "group_id": 3,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 9,
+      "group_id": 4,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 10,
+      "group_id": 5,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 11,
+      "group_id": 5,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 12,
+      "group_id": 6,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 14,
+      "group_id": 7,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 15,
+      "group_id": 8,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 17,
+      "group_id": 9,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 18,
+      "group_id": 2,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 19,
+      "group_id": 10,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 20,
+      "group_id": 10,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 21,
+      "group_id": 11,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 22,
+      "group_id": 12,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 24,
+      "group_id": 13,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 25,
+      "group_id": 3,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 26,
+      "group_id": 14,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 27,
+      "group_id": 14,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 28,
+      "group_id": 15,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 30,
+      "group_id": 16,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 32,
+      "group_id": 17,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 34,
+      "group_id": 18,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 35,
+      "group_id": 18,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 37,
+      "group_id": 18,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 39,
+      "group_id": 19,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 40,
+      "group_id": 19,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 41,
+      "group_id": 20,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 43,
+      "group_id": 21,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 44,
+      "group_id": 22,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 45,
+      "group_id": 22,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 46,
+      "group_id": 23,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 47,
+      "group_id": 24,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 52,
+      "group_id": 25,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 55,
+      "group_id": 26,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 58,
+      "group_id": 27,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 60,
+      "group_id": 28,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 61,
+      "group_id": 28,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 62,
+      "group_id": 5,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 63,
+      "group_id": 29,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 64,
+      "group_id": 29,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 66,
+      "group_id": 30,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 67,
+      "group_id": 31,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 68,
+      "group_id": 32,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 69,
+      "group_id": 33,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 71,
+      "group_id": 34,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 73,
+      "group_id": 35,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 74,
+      "group_id": 36,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 76,
+      "group_id": 37,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 77,
+      "group_id": 37,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 78,
+      "group_id": 38,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 79,
+      "group_id": 39,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 80,
+      "group_id": 40,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 81,
+      "group_id": 41,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 82,
+      "group_id": 42,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 85,
+      "group_id": 43,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 86,
+      "group_id": 43,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 88,
+      "group_id": 44,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 89,
+      "group_id": 45,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 90,
+      "group_id": 45,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 91,
+      "group_id": 46,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 92,
+      "group_id": 46,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 93,
+      "group_id": 47,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 95,
+      "group_id": 48,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 96,
+      "group_id": 49,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 98,
+      "group_id": 50,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 104,
+      "group_id": 51,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 105,
+      "group_id": 52,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 106,
+      "group_id": 53,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 108,
+      "group_id": 54,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 109,
+      "group_id": 55,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 111,
+      "group_id": 56,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 112,
+      "group_id": 57,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 114,
+      "group_id": 58,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 116,
+      "group_id": 59,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 119,
+      "group_id": 60,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 120,
+      "group_id": 60,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 121,
+      "group_id": 61,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 122,
+      "group_id": 61,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 123,
+      "group_id": 62,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 126,
+      "group_id": 63,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 134,
+      "group_id": 64,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 138,
+      "group_id": 65,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 139,
+      "group_id": 66,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 144,
+      "group_id": 67,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 149,
+      "group_id": 68,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 152,
+      "group_id": 69,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 153,
+      "group_id": 70,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 154,
+      "group_id": 70,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 155,
+      "group_id": 71,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 156,
+      "group_id": 71,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 157,
+      "group_id": 72,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 159,
+      "group_id": 73,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 160,
+      "group_id": 74,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 161,
+      "group_id": 75,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 164,
+      "group_id": 76,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 165,
+      "group_id": 77,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 166,
+      "group_id": 78,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 167,
+      "group_id": 78,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 168,
+      "group_id": 76,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 169,
+      "group_id": 77,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 172,
+      "group_id": 79,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 173,
+      "group_id": 80,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 174,
+      "group_id": 81,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 175,
+      "group_id": 81,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 176,
+      "group_id": 5,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 177,
+      "group_id": 82,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 178,
+      "group_id": 83,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 181,
+      "group_id": 84,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 182,
+      "group_id": 85,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 184,
+      "group_id": 86,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 186,
+      "group_id": 87,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 187,
+      "group_id": 87,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 189,
+      "group_id": 88,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 196,
+      "group_id": 89,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 197,
+      "group_id": 90,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 199,
+      "group_id": 91,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 200,
+      "group_id": 92,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 201,
+      "group_id": 93,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 203,
+      "group_id": 94,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 204,
+      "group_id": 95,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 205,
+      "group_id": 95,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 209,
+      "group_id": 5,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 210,
+      "group_id": 96,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 211,
+      "group_id": 97,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 214,
+      "group_id": 98,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 220,
+      "group_id": 99,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 221,
+      "group_id": 100,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 222,
+      "group_id": 100,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 223,
+      "group_id": 101,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 224,
+      "group_id": 102,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 225,
+      "group_id": 103,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 226,
+      "group_id": 103,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 227,
+      "group_id": 104,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 228,
+      "group_id": 105,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 229,
+      "group_id": 106,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 235,
+      "group_id": 107,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 241,
+      "group_id": 108,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 242,
+      "group_id": 108,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 243,
+      "group_id": 109,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 244,
+      "group_id": 110,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 245,
+      "group_id": 111,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 246,
+      "group_id": 111,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 247,
+      "group_id": 112,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 250,
+      "group_id": 113,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 251,
+      "group_id": 113,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 253,
+      "group_id": 114,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 254,
+      "group_id": 114,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 255,
+      "group_id": 115,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 256,
+      "group_id": 116,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 258,
+      "group_id": 117,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 259,
+      "group_id": 118,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 262,
+      "group_id": 119,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 263,
+      "group_id": 120,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 264,
+      "group_id": 120,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 265,
+      "group_id": 121,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 266,
+      "group_id": 122,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 267,
+      "group_id": 123,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 272,
+      "group_id": 124,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 277,
+      "group_id": 125,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 278,
+      "group_id": 126,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 280,
+      "group_id": 127,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 281,
+      "group_id": 128,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 283,
+      "group_id": 129,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 285,
+      "group_id": 130,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 286,
+      "group_id": 131,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 287,
+      "group_id": 131,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 290,
+      "group_id": 132,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 292,
+      "group_id": 133,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 293,
+      "group_id": 134,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 296,
+      "group_id": 135,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 299,
+      "group_id": 136,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 301,
+      "group_id": 137,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 304,
+      "group_id": 138,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 305,
+      "group_id": 138,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 306,
+      "group_id": 139,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 308,
+      "group_id": 140,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 309,
+      "group_id": 139,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 310,
+      "group_id": 141,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 313,
+      "group_id": 141,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 315,
+      "group_id": 142,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 316,
+      "group_id": 143,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 317,
+      "group_id": 144,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 323,
+      "group_id": 145,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 325,
+      "group_id": 146,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 326,
+      "group_id": 146,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 330,
+      "group_id": 147,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 331,
+      "group_id": 148,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 332,
+      "group_id": 149,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 333,
+      "group_id": 149,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 334,
+      "group_id": 150,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 335,
+      "group_id": 151,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 336,
+      "group_id": 152,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 337,
+      "group_id": 152,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 339,
+      "group_id": 153,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 340,
+      "group_id": 154,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 341,
+      "group_id": 154,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 342,
+      "group_id": 155,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 345,
+      "group_id": 156,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 346,
+      "group_id": 157,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 347,
+      "group_id": 157,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 349,
+      "group_id": 19,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 351,
+      "group_id": 158,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 352,
+      "group_id": 159,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 355,
+      "group_id": 160,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 356,
+      "group_id": 161,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 357,
+      "group_id": 162,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 358,
+      "group_id": 162,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 361,
+      "group_id": 163,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 363,
+      "group_id": 164,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 364,
+      "group_id": 165,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 365,
+      "group_id": 166,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 366,
+      "group_id": 167,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 367,
+      "group_id": 168,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 368,
+      "group_id": 168,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 369,
+      "group_id": 169,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 370,
+      "group_id": 170,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 371,
+      "group_id": 170,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 372,
+      "group_id": 171,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 375,
+      "group_id": 172,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 376,
+      "group_id": 173,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 377,
+      "group_id": 174,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 378,
+      "group_id": 175,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 379,
+      "group_id": 176,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 381,
+      "group_id": 177,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 382,
+      "group_id": 178,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 383,
+      "group_id": 179,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 389,
+      "group_id": 180,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 390,
+      "group_id": 180,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 391,
+      "group_id": 180,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 392,
+      "group_id": 180,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 393,
+      "group_id": 180,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 394,
+      "group_id": 181,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 396,
+      "group_id": 182,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 397,
+      "group_id": 182,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 398,
+      "group_id": 183,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 400,
+      "group_id": 184,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 401,
+      "group_id": 185,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 403,
+      "group_id": 186,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 404,
+      "group_id": 187,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 406,
+      "group_id": 188,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 407,
+      "group_id": 189,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 413,
+      "group_id": 190,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 414,
+      "group_id": 190,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 416,
+      "group_id": 191,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 417,
+      "group_id": 191,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 418,
+      "group_id": 192,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 420,
+      "group_id": 193,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 422,
+      "group_id": 194,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 423,
+      "group_id": 195,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 425,
+      "group_id": 196,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 426,
+      "group_id": 197,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 428,
+      "group_id": 197,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 429,
+      "group_id": 198,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 430,
+      "group_id": 199,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 432,
+      "group_id": 200,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 434,
+      "group_id": 201,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 435,
+      "group_id": 201,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 441,
+      "group_id": 202,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 444,
+      "group_id": 203,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 445,
+      "group_id": 204,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 447,
+      "group_id": 205,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 448,
+      "group_id": 205,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 449,
+      "group_id": 111,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 453,
+      "group_id": 206,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 454,
+      "group_id": 206,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 455,
+      "group_id": 207,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 456,
+      "group_id": 208,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 458,
+      "group_id": 209,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 461,
+      "group_id": 210,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 463,
+      "group_id": 211,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 466,
+      "group_id": 212,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 469,
+      "group_id": 213,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 470,
+      "group_id": 214,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 472,
+      "group_id": 215,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 473,
+      "group_id": 216,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 474,
+      "group_id": 217,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 479,
+      "group_id": 218,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 480,
+      "group_id": 218,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 481,
+      "group_id": 219,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 482,
+      "group_id": 220,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 483,
+      "group_id": 221,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 484,
+      "group_id": 222,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 485,
+      "group_id": 223,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 486,
+      "group_id": 222,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 487,
+      "group_id": 223,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 488,
+      "group_id": 224,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 489,
+      "group_id": 225,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 490,
+      "group_id": 226,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 492,
+      "group_id": 227,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 493,
+      "group_id": 228,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 494,
+      "group_id": 229,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 495,
+      "group_id": 230,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 498,
+      "group_id": 230,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 499,
+      "group_id": 231,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 500,
+      "group_id": 232,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 504,
+      "group_id": 233,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 505,
+      "group_id": 234,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 506,
+      "group_id": 235,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 509,
+      "group_id": 236,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 515,
+      "group_id": 237,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 523,
+      "group_id": 238,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 524,
+      "group_id": 238,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 526,
+      "group_id": 239,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 529,
+      "group_id": 240,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 530,
+      "group_id": 240,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 531,
+      "group_id": 240,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 537,
+      "group_id": 241,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 541,
+      "group_id": 175,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 542,
+      "group_id": 242,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 545,
+      "group_id": 243,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 547,
+      "group_id": 244,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 548,
+      "group_id": 245,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 550,
+      "group_id": 246,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 553,
+      "group_id": 247,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 555,
+      "group_id": 248,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 557,
+      "group_id": 249,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 559,
+      "group_id": 250,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 562,
+      "group_id": 251,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 563,
+      "group_id": 252,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 564,
+      "group_id": 252,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 565,
+      "group_id": 253,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 566,
+      "group_id": 253,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 568,
+      "group_id": 254,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 570,
+      "group_id": 255,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 571,
+      "group_id": 255,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 572,
+      "group_id": 256,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 573,
+      "group_id": 257,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 574,
+      "group_id": 257,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 576,
+      "group_id": 258,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 579,
+      "group_id": 259,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 580,
+      "group_id": 260,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 582,
+      "group_id": 261,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 584,
+      "group_id": 261,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 585,
+      "group_id": 262,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 588,
+      "group_id": 263,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 590,
+      "group_id": 264,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 591,
+      "group_id": 265,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 592,
+      "group_id": 265,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 594,
+      "group_id": 266,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 595,
+      "group_id": 267,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 600,
+      "group_id": 268,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 601,
+      "group_id": 268,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 602,
+      "group_id": 142,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 603,
+      "group_id": 269,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 606,
+      "group_id": 143,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 607,
+      "group_id": 144,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 609,
+      "group_id": 270,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 610,
+      "group_id": 270,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 611,
+      "group_id": 271,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 612,
+      "group_id": 272,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 614,
+      "group_id": 273,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 615,
+      "group_id": 273,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 616,
+      "group_id": 274,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 617,
+      "group_id": 274,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 618,
+      "group_id": 275,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 620,
+      "group_id": 276,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 621,
+      "group_id": 277,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 622,
+      "group_id": 278,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 624,
+      "group_id": 279,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 625,
+      "group_id": 279,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 626,
+      "group_id": 280,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 631,
+      "group_id": 281,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 632,
+      "group_id": 282,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 633,
+      "group_id": 283,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 635,
+      "group_id": 284,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 638,
+      "group_id": 285,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 640,
+      "group_id": 286,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 642,
+      "group_id": 287,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 643,
+      "group_id": 288,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 645,
+      "group_id": 289,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 646,
+      "group_id": 289,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 647,
+      "group_id": 290,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 648,
+      "group_id": 290,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 650,
+      "group_id": 291,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 651,
+      "group_id": 292,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 652,
+      "group_id": 292,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 653,
+      "group_id": 293,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 654,
+      "group_id": 294,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 655,
+      "group_id": 294,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 657,
+      "group_id": 295,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 658,
+      "group_id": 296,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 661,
+      "group_id": 297,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 662,
+      "group_id": 298,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 663,
+      "group_id": 299,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 665,
+      "group_id": 300,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 666,
+      "group_id": 301,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 667,
+      "group_id": 302,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 668,
+      "group_id": 302,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 669,
+      "group_id": 302,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 670,
+      "group_id": 303,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 671,
+      "group_id": 303,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 672,
+      "group_id": 304,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 673,
+      "group_id": 305,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 676,
+      "group_id": 306,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 677,
+      "group_id": 306,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 679,
+      "group_id": 307,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 680,
+      "group_id": 308,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 681,
+      "group_id": 309,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 682,
+      "group_id": 310,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 683,
+      "group_id": 309,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 685,
+      "group_id": 311,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 686,
+      "group_id": 312,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 687,
+      "group_id": 312,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 688,
+      "group_id": 311,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 689,
+      "group_id": 8,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 694,
+      "group_id": 313,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 696,
+      "group_id": 314,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 698,
+      "group_id": 315,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 703,
+      "group_id": 316,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 704,
+      "group_id": 317,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 705,
+      "group_id": 318,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 709,
+      "group_id": 319,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 710,
+      "group_id": 318,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 713,
+      "group_id": 320,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 714,
+      "group_id": 320,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 717,
+      "group_id": 321,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 724,
+      "group_id": 322,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 726,
+      "group_id": 323,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 730,
+      "group_id": 324,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 732,
+      "group_id": 325,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 733,
+      "group_id": 325,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 734,
+      "group_id": 326,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 736,
+      "group_id": 327,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 737,
+      "group_id": 328,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 738,
+      "group_id": 328,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 739,
+      "group_id": 329,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 740,
+      "group_id": 330,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 745,
+      "group_id": 331,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 746,
+      "group_id": 331,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 747,
+      "group_id": 332,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 748,
+      "group_id": 332,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 749,
+      "group_id": 333,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 751,
+      "group_id": 334,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 752,
+      "group_id": 335,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 753,
+      "group_id": 336,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 755,
+      "group_id": 337,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 757,
+      "group_id": 338,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 758,
+      "group_id": 339,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 760,
+      "group_id": 340,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 761,
+      "group_id": 341,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 762,
+      "group_id": 64,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 764,
+      "group_id": 342,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 765,
+      "group_id": 343,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 766,
+      "group_id": 343,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 767,
+      "group_id": 344,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 771,
+      "group_id": 345,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 772,
+      "group_id": 346,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 774,
+      "group_id": 347,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 776,
+      "group_id": 347,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 777,
+      "group_id": 347,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 778,
+      "group_id": 348,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 779,
+      "group_id": 348,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 780,
+      "group_id": 349,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 782,
+      "group_id": 350,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 787,
+      "group_id": 351,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 788,
+      "group_id": 351,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 789,
+      "group_id": 352,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 790,
+      "group_id": 352,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 791,
+      "group_id": 353,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 792,
+      "group_id": 354,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 795,
+      "group_id": 355,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 797,
+      "group_id": 356,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 798,
+      "group_id": 357,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 799,
+      "group_id": 296,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 801,
+      "group_id": 358,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 802,
+      "group_id": 358,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 803,
+      "group_id": 358,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 804,
+      "group_id": 358,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 807,
+      "group_id": 359,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 810,
+      "group_id": 360,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 812,
+      "group_id": 361,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 813,
+      "group_id": 362,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 815,
+      "group_id": 363,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 816,
+      "group_id": 363,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 817,
+      "group_id": 364,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 818,
+      "group_id": 365,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 822,
+      "group_id": 366,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 825,
+      "group_id": 366,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 826,
+      "group_id": 367,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 828,
+      "group_id": 368,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 835,
+      "group_id": 369,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 838,
+      "group_id": 370,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 840,
+      "group_id": 371,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 841,
+      "group_id": 372,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 844,
+      "group_id": 373,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 846,
+      "group_id": 374,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 848,
+      "group_id": 49,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 853,
+      "group_id": 171,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 854,
+      "group_id": 375,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 855,
+      "group_id": 376,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 856,
+      "group_id": 377,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 857,
+      "group_id": 378,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 858,
+      "group_id": 379,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 860,
+      "group_id": 380,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 861,
+      "group_id": 380,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 863,
+      "group_id": 381,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 866,
+      "group_id": 382,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 867,
+      "group_id": 383,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 871,
+      "group_id": 384,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 876,
+      "group_id": 384,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 877,
+      "group_id": 385,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 881,
+      "group_id": 386,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 883,
+      "group_id": 386,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 884,
+      "group_id": 386,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 885,
+      "group_id": 387,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 886,
+      "group_id": 387,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 890,
+      "group_id": 388,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 891,
+      "group_id": 388,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 893,
+      "group_id": 389,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 894,
+      "group_id": 390,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 895,
+      "group_id": 391,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 896,
+      "group_id": 392,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 897,
+      "group_id": 392,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 898,
+      "group_id": 393,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 899,
+      "group_id": 393,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 900,
+      "group_id": 394,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 901,
+      "group_id": 395,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 902,
+      "group_id": 396,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 908,
+      "group_id": 397,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 909,
+      "group_id": 398,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 910,
+      "group_id": 398,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 912,
+      "group_id": 398,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 916,
+      "group_id": 399,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 917,
+      "group_id": 400,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 919,
+      "group_id": 401,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 923,
+      "group_id": 402,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 925,
+      "group_id": 402,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 926,
+      "group_id": 403,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 927,
+      "group_id": 403,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 928,
+      "group_id": 404,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 929,
+      "group_id": 404,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 930,
+      "group_id": 405,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 933,
+      "group_id": 406,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 934,
+      "group_id": 407,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 935,
+      "group_id": 408,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 938,
+      "group_id": 409,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 939,
+      "group_id": 410,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 940,
+      "group_id": 411,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 941,
+      "group_id": 411,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 942,
+      "group_id": 412,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 944,
+      "group_id": 413,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 945,
+      "group_id": 414,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 946,
+      "group_id": 414,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 949,
+      "group_id": 415,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 951,
+      "group_id": 416,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 952,
+      "group_id": 417,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 953,
+      "group_id": 417,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 954,
+      "group_id": 417,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 955,
+      "group_id": 418,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 959,
+      "group_id": 419,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 962,
+      "group_id": 420,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 963,
+      "group_id": 421,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 964,
+      "group_id": 421,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 965,
+      "group_id": 422,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 969,
+      "group_id": 423,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 970,
+      "group_id": 423,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 972,
+      "group_id": 424,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 973,
+      "group_id": 424,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 976,
+      "group_id": 425,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 977,
+      "group_id": 426,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 978,
+      "group_id": 426,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 979,
+      "group_id": 427,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 980,
+      "group_id": 428,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 984,
+      "group_id": 429,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 988,
+      "group_id": 430,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 989,
+      "group_id": 431,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 990,
+      "group_id": 432,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 992,
+      "group_id": 433,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 994,
+      "group_id": 434,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 996,
+      "group_id": 435,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 997,
+      "group_id": 436,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 998,
+      "group_id": 436,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 999,
+      "group_id": 434,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1000,
+      "group_id": 437,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1001,
+      "group_id": 438,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1002,
+      "group_id": 439,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1003,
+      "group_id": 440,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 1004,
+      "group_id": 441,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 1005,
+      "group_id": 441,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 1006,
+      "group_id": 442,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1008,
+      "group_id": 443,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1009,
+      "group_id": 444,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1011,
+      "group_id": 445,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1015,
+      "group_id": 446,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 1016,
+      "group_id": 447,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 1018,
+      "group_id": 448,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1023,
+      "group_id": 449,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 1025,
+      "group_id": 271,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 1026,
+      "group_id": 450,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1027,
+      "group_id": 450,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1028,
+      "group_id": 451,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1030,
+      "group_id": 452,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1031,
+      "group_id": 453,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1032,
+      "group_id": 275,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1033,
+      "group_id": 275,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1034,
+      "group_id": 454,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1035,
+      "group_id": 454,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1036,
+      "group_id": 455,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1037,
+      "group_id": 456,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1038,
+      "group_id": 456,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1040,
+      "group_id": 457,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1042,
+      "group_id": 458,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 1043,
+      "group_id": 459,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 1044,
+      "group_id": 460,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1045,
+      "group_id": 460,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1046,
+      "group_id": 461,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1047,
+      "group_id": 462,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 1048,
+      "group_id": 463,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1050,
+      "group_id": 464,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1052,
+      "group_id": 465,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1053,
+      "group_id": 465,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1054,
+      "group_id": 466,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 1055,
+      "group_id": 467,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1056,
+      "group_id": 206,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1058,
+      "group_id": 468,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1065,
+      "group_id": 469,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1067,
+      "group_id": 470,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1068,
+      "group_id": 470,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1069,
+      "group_id": 206,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1070,
+      "group_id": 471,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1072,
+      "group_id": 472,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1073,
+      "group_id": 473,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1074,
+      "group_id": 474,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1075,
+      "group_id": 474,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1081,
+      "group_id": 475,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1084,
+      "group_id": 476,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1085,
+      "group_id": 477,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 1087,
+      "group_id": 478,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1090,
+      "group_id": 479,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1091,
+      "group_id": 480,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1096,
+      "group_id": 481,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1097,
+      "group_id": 482,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 1098,
+      "group_id": 483,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 1101,
+      "group_id": 484,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1102,
+      "group_id": 484,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1103,
+      "group_id": 485,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 1105,
+      "group_id": 486,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 1106,
+      "group_id": 486,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 1109,
+      "group_id": 487,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1111,
+      "group_id": 488,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1112,
+      "group_id": 489,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1114,
+      "group_id": 490,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 1115,
+      "group_id": 491,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1118,
+      "group_id": 492,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1119,
+      "group_id": 493,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1120,
+      "group_id": 493,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1125,
+      "group_id": 494,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1126,
+      "group_id": 494,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1127,
+      "group_id": 495,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 1128,
+      "group_id": 496,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1133,
+      "group_id": 497,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1134,
+      "group_id": 498,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 1135,
+      "group_id": 498,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 1136,
+      "group_id": 498,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 1138,
+      "group_id": 499,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1139,
+      "group_id": 500,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1141,
+      "group_id": 500,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1142,
+      "group_id": 501,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 1145,
+      "group_id": 502,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1148,
+      "group_id": 503,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1153,
+      "group_id": 504,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1156,
+      "group_id": 505,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1157,
+      "group_id": 506,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 1158,
+      "group_id": 506,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 1159,
+      "group_id": 506,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 1161,
+      "group_id": 507,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1162,
+      "group_id": 508,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1164,
+      "group_id": 509,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 1165,
+      "group_id": 509,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 1166,
+      "group_id": 510,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 1168,
+      "group_id": 511,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1169,
+      "group_id": 512,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1170,
+      "group_id": 513,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1171,
+      "group_id": 513,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1173,
+      "group_id": 514,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 1174,
+      "group_id": 515,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1176,
+      "group_id": 516,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1177,
+      "group_id": 517,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1178,
+      "group_id": 518,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1181,
+      "group_id": 441,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 1182,
+      "group_id": 519,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1183,
+      "group_id": 520,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1184,
+      "group_id": 521,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1186,
+      "group_id": 522,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1188,
+      "group_id": 523,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1190,
+      "group_id": 524,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 1193,
+      "group_id": 525,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 1195,
+      "group_id": 526,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 1205,
+      "group_id": 527,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1206,
+      "group_id": 528,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 1208,
+      "group_id": 529,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 1209,
+      "group_id": 530,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1210,
+      "group_id": 531,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1211,
+      "group_id": 531,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1212,
+      "group_id": 532,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1214,
+      "group_id": 533,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1215,
+      "group_id": 314,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 1218,
+      "group_id": 534,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1219,
+      "group_id": 535,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1220,
+      "group_id": 536,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1223,
+      "group_id": 537,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1224,
+      "group_id": 538,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 1227,
+      "group_id": 539,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1228,
+      "group_id": 539,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1229,
+      "group_id": 540,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1230,
+      "group_id": 541,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1231,
+      "group_id": 542,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1234,
+      "group_id": 543,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1235,
+      "group_id": 544,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 1236,
+      "group_id": 544,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 1237,
+      "group_id": 545,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 1238,
+      "group_id": 546,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1239,
+      "group_id": 547,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 1244,
+      "group_id": 548,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 1246,
+      "group_id": 549,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1247,
+      "group_id": 550,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 1248,
+      "group_id": 551,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1249,
+      "group_id": 552,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1253,
+      "group_id": 553,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1254,
+      "group_id": 554,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 1255,
+      "group_id": 555,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1257,
+      "group_id": 556,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 1258,
+      "group_id": 557,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1260,
+      "group_id": 558,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1261,
+      "group_id": 536,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1263,
+      "group_id": 559,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1265,
+      "group_id": 560,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1268,
+      "group_id": 561,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1269,
+      "group_id": 562,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 1275,
+      "group_id": 563,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 1276,
+      "group_id": 564,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 1284,
+      "group_id": 565,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 1288,
+      "group_id": 566,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 1289,
+      "group_id": 567,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1291,
+      "group_id": 568,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 1293,
+      "group_id": 569,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 1294,
+      "group_id": 418,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 1295,
+      "group_id": 567,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1297,
+      "group_id": 570,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1300,
+      "group_id": 571,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1302,
+      "group_id": 572,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 1304,
+      "group_id": 572,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 1305,
+      "group_id": 572,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 1306,
+      "group_id": 573,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1307,
+      "group_id": 574,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1308,
+      "group_id": 575,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1309,
+      "group_id": 574,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1310,
+      "group_id": 576,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1311,
+      "group_id": 577,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1312,
+      "group_id": 578,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1314,
+      "group_id": 579,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1315,
+      "group_id": 579,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1322,
+      "group_id": 580,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 1323,
+      "group_id": 581,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1324,
+      "group_id": 581,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1325,
+      "group_id": 582,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1327,
+      "group_id": 583,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1328,
+      "group_id": 584,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1330,
+      "group_id": 585,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1331,
+      "group_id": 585,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1333,
+      "group_id": 586,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1334,
+      "group_id": 587,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 1340,
+      "group_id": 588,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1341,
+      "group_id": 588,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1342,
+      "group_id": 589,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1345,
+      "group_id": 590,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1346,
+      "group_id": 591,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 1347,
+      "group_id": 592,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 1348,
+      "group_id": 592,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 1349,
+      "group_id": 593,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1350,
+      "group_id": 593,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1351,
+      "group_id": 594,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1353,
+      "group_id": 595,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1355,
+      "group_id": 596,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1356,
+      "group_id": 597,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1360,
+      "group_id": 124,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1361,
+      "group_id": 598,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 1364,
+      "group_id": 599,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1366,
+      "group_id": 600,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1367,
+      "group_id": 601,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 1371,
+      "group_id": 602,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 1372,
+      "group_id": 603,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1373,
+      "group_id": 603,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1374,
+      "group_id": 604,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1375,
+      "group_id": 604,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1376,
+      "group_id": 605,
+      "fold_id": 6,
+      "split": "train"
+    },
+    {
+      "claim_id": 1378,
+      "group_id": 344,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1380,
+      "group_id": 606,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1381,
+      "group_id": 607,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1383,
+      "group_id": 608,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1386,
+      "group_id": 609,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1387,
+      "group_id": 610,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1390,
+      "group_id": 611,
+      "fold_id": 2,
+      "split": "train"
+    },
+    {
+      "claim_id": 1391,
+      "group_id": 612,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1392,
+      "group_id": 613,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1393,
+      "group_id": 614,
+      "fold_id": 7,
+      "split": "train"
+    },
+    {
+      "claim_id": 1394,
+      "group_id": 615,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1397,
+      "group_id": 616,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1398,
+      "group_id": 617,
+      "fold_id": 5,
+      "split": "train"
+    },
+    {
+      "claim_id": 1400,
+      "group_id": 618,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1401,
+      "group_id": 619,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1402,
+      "group_id": 620,
+      "fold_id": 4,
+      "split": "train"
+    },
+    {
+      "claim_id": 1403,
+      "group_id": 621,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1404,
+      "group_id": 621,
+      "fold_id": 1,
+      "split": "calibration"
+    },
+    {
+      "claim_id": 1405,
+      "group_id": 622,
+      "fold_id": 0,
+      "split": "validation"
+    },
+    {
+      "claim_id": 1406,
+      "group_id": 623,
+      "fold_id": 3,
+      "split": "train"
+    },
+    {
+      "claim_id": 1407,
+      "group_id": 624,
+      "fold_id": 0,
+      "split": "validation"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+# Virtual environments
+.venv/
+.venv_sciv/
+venv/
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Testing and linting caches
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+
+# Raw and generated datasets
+data/raw/
+data/processed/
+
+# Generated model artifacts
+artifacts/
+checkpoints/
+models/
+*.safetensors
+*.pt
+*.pth
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary experimental split
+configs/split_manifest_new.json

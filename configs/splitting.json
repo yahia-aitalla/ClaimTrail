@@ -1,0 +1,22 @@
+{
+    "normalization": {
+        "unicode_form": "NFC",
+        "lowercase": true
+    },
+    "tfidf": {
+        "analyzer": "char_wb",
+        "ngram_range": [3, 5],
+        "norm": "l2"
+    },
+    "grouping": {
+        "similarity_threshold": 0.70,
+        "excluded_pairs": []
+    },
+    "splitting": {
+        "n_splits": 8,
+        "shuffle": true,
+        "random_state": 42,
+        "validation_fold": 0,
+        "calibration_fold": 1
+    }
+}
