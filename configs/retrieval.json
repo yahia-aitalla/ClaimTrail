@@ -1,0 +1,39 @@
+{
+  "evaluation_split": "validation",
+  "lexical": {
+    "method": "BM25",
+    "k1": 0.6,
+    "b": 0.75
+  },
+  "bm25_baseline": {
+    "k1": 1.2,
+    "b": 0.75
+  },
+  "minilm": {
+    "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_dimension": 384,
+    "max_seq_length": 256,
+    "normalize_embeddings": true,
+    "chunk_max_length": 240,
+    "chunk_overlap": 48,
+    "revision": null
+  },
+  "dense": {
+    "model_name": "BAAI/bge-small-en-v1.5",
+    "embedding_dimension": 384,
+    "max_seq_length": 512,
+    "normalize_embeddings": true,
+    "representation": "document",
+    "query_prefix": "Represent this sentence for searching relevant passages: ",
+    "document_prompt": "",
+    "index_type": "IndexFlatIP",
+    "revision": null
+  },
+  "fusion": {
+    "method": "RRF",
+    "rank_constant": 60.0,
+    "candidate_k": 100
+  },
+  "top_k": 30,
+  "encoding_batch_size": 32
+}
