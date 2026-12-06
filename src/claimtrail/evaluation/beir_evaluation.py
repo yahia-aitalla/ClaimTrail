@@ -4,7 +4,8 @@ BEIR_URL = "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/s
 BEIR_K_VALUES = (1, 3, 5, 10, 20, 30, 100)
 
 
-def load_beir_scifact(root: Path, indexed_corpus: dict[int, str]):
+def load_beir_scifact(root: Path, indexed_corpus: dict[int, str], *,
+                     expected_corpus_size: int = 5183, expected_query_count: int = 300):
     from beir import util
     from beir.datasets.data_loader import GenericDataLoader
     directory = root / "data/external/beir"
@@ -13,7 +14,7 @@ def load_beir_scifact(root: Path, indexed_corpus: dict[int, str]):
     if not (path / "qrels/test.tsv").is_file():
         path = Path(util.download_and_unzip(BEIR_URL, str(directory)))
     corpus, queries, qrels = GenericDataLoader(data_folder=str(path)).load(split="test")
-    if len(corpus) != 5183 or len(queries) != 300 or set(queries) != set(qrels):
+    if len(corpus) != expected_corpus_size or len(queries) != expected_query_count or set(queries) != set(qrels):
         raise ValueError("Unexpected BEIR SciFact dataset.")
     if {int(d) for d in corpus} != set(indexed_corpus):
         raise ValueError("BEIR corpus IDs differ from indexed corpus.")

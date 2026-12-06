@@ -39,7 +39,7 @@ def load_json(path: str | Path) -> Any:
         return json.load(file)
 
 
-def save_json(data: Any, path: str | Path) -> None:
+def save_json(data: Any, path: str | Path, *, allow_nan: bool = True) -> None:
     """
     Save a Python object to a JSON file.
     """
@@ -57,5 +57,6 @@ def save_json(data: Any, path: str | Path) -> None:
             data,
             file,
             ensure_ascii=False,
-            indent=2
+            indent=2,
+            allow_nan=allow_nan
         )

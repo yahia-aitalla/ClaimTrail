@@ -44,3 +44,26 @@ configs/split_manifest_new.json
 # Operating system
 .DS_Store
 Thumbs.db
+
+# Type checking
+.mypy_cache/
+.pyright/
+
+# Hugging Face and local caches
+.cache/
+.huggingface/
+
+# Training logs
+wandb/
+runs/
+lightning_logs/
+
+# Local model weights
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# Temporary files
+*.tmp
+*.log
